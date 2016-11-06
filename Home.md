@@ -8,24 +8,43 @@ w,a,s,d - movement
 mouse - looking
 
 game:
+
 mouse1 - shoot
+
 mouse2 - zoom
+
 mouse3,4 - cycle weapons
+
 f - melee
+
 e - enter edit mode
 
+
 edit:
+
 e - exit edit mode
+
 r - to rotate cubes
+
 q - to slant one corner of a cube
+
 f - to push one face of the cube
+
 h - height map mode, h + mouse3,4 to change the brush (look in the left corner to see which is selected). 
      Mouse3,4 to modify the terian, his space before starting or it will only modify selected cube.
+
 space - delsect
+
 c - copy selected cubes
+
 v - paste selected cubes
+
 x - to flip selected cubes
+
 z,u - to undo
+
 i - to redo
+
 tab - go to selection
+
 /, enter command mode
